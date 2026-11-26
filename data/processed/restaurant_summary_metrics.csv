@@ -1,0 +1,41 @@
+restaurant_id,restaurant_name,city,zone,cuisine_type,price_tier,partner_tier,is_active,total_orders,cancelled_orders,completed_orders,rated_orders,missing_rating_orders,on_time_orders,delayed_orders,extreme_delay_orders,avg_delivery_time_min,median_delivery_time_min,avg_prep_time_min,avg_transit_time_min,avg_delay_minutes,avg_customer_rating,avg_delivery_rating,total_revenue_inr,avg_order_value_inr,sla_compliance_pct,extreme_delay_pct,cancellation_rate_pct,performance_score,overall_rank
+RST-040,Kayani Bakery & Cafe,Pune,Camp,Desserts & Cafe,Budget,Gold,1,136,4,132,120,12,117,15,9,32.57,30.0,14.02,18.55,1.95,4.62,4.6,39106.1,296.26,88.64,6.82,2.94,87.51,1
+RST-033,Vaishali Heritage Dosa,Pune,FC Road,South Indian,Budget,Gold,1,141,2,139,130,9,125,14,4,31.44,29.3,14.46,16.98,1.2,4.51,4.67,41148.02,296.03,89.93,2.88,1.42,87.29,2
+RST-024,Theobroma Cocoa House,Mumbai,Juhu,Desserts & Cafe,Mid-Range,Gold,1,126,7,119,111,8,104,15,6,32.17,29.7,14.71,17.46,1.96,4.59,4.57,72625.2,610.3,87.39,5.04,5.56,86.92,3
+RST-010,Sagar Ratna Royal,Delhi NCR,Saket,South Indian,Mid-Range,Gold,1,158,3,155,141,14,138,17,5,32.31,30.8,16.62,15.68,1.35,4.37,4.61,96620.0,623.35,89.03,3.23,1.9,85.24,4
+RST-003,Udupi Darshini Express,Bengaluru,Jayanagar,South Indian,Budget,Gold,1,158,7,151,126,25,133,18,7,32.94,30.1,14.56,18.38,2.17,4.42,4.58,45291.1,299.94,88.08,4.64,4.43,85.18,5
+RST-016,Kesar Sweet & Chai,Delhi NCR,Lajpat Nagar,Desserts & Cafe,Budget,Silver,1,107,4,103,94,9,94,9,0,32.0,31.1,15.77,16.23,0.48,4.27,4.66,30730.62,298.36,91.26,0.0,3.74,85.14,6
+RST-025,Paradise Royal Biryani,Hyderabad,Secunderabad,Biryani & Mughlai,Mid-Range,Gold,1,152,3,149,138,11,123,26,3,33.73,31.9,16.83,16.9,1.22,4.62,4.63,87910.79,590.01,82.55,2.01,1.97,84.94,7
+RST-001,Meghana Spice Kitchen,Bengaluru,Koramangala,Biryani & Mughlai,Mid-Range,Gold,1,171,1,170,159,11,143,27,8,34.76,31.85,17.26,17.5,1.44,4.6,4.62,105986.18,623.45,84.12,4.71,0.58,84.91,8
+RST-031,Millet & Greens Cafe,Hyderabad,Banjara Hills,Healthy & Bowls,Mid-Range,Gold,1,141,4,137,123,14,119,18,4,31.96,29.8,14.82,17.14,1.54,4.35,4.63,82854.88,604.78,86.86,2.92,2.84,84.42,9
+RST-026,Chutneys Tiffin House,Hyderabad,Banjara Hills,South Indian,Budget,Gold,1,168,6,162,151,11,140,22,10,34.9,32.25,14.87,20.03,2.29,4.46,4.55,48229.76,297.71,86.42,6.17,3.57,84.26,10
+RST-018,Bombay Coastal Curry,Mumbai,Bandra West,South Indian,Premium,Gold,1,147,3,144,134,10,122,22,8,34.17,31.4,16.77,17.4,1.83,4.49,4.62,154747.81,1074.64,84.72,5.56,2.04,84.24,11
+RST-015,FitBite Protein Kitchen,Delhi NCR,Gurugram DLF,Healthy & Bowls,Premium,Gold,1,153,7,146,136,10,123,23,9,34.58,31.35,17.29,17.29,2.39,4.48,4.62,159304.34,1091.13,84.25,6.16,4.58,83.82,12
+RST-007,Belgian Waffle & Brew,Bengaluru,Indiranagar,Desserts & Cafe,Budget,Silver,1,81,0,81,74,7,73,8,1,33.42,32.5,14.86,18.56,1.17,4.23,4.63,24272.67,299.66,90.12,1.23,0.0,83.81,13
+RST-032,Concu Pastry Atelier,Hyderabad,Jubilee Hills,Desserts & Cafe,Premium,Gold,1,171,4,167,148,19,137,30,12,33.9,29.7,14.72,19.19,2.49,4.52,4.57,188491.18,1128.69,82.04,7.19,2.34,83.7,14
+RST-019,Joey's Artisan Pizza,Mumbai,Andheri West,Pizza & Italian,Mid-Range,Gold,1,148,3,145,139,6,116,29,9,35.54,31.9,18.32,17.22,2.28,4.5,4.65,87558.37,603.85,80.0,6.21,2.03,82.17,15
+RST-038,Camp Burger Co.,Pune,Camp,Burgers & Fast Food,Budget,Gold,1,144,3,141,133,8,119,22,8,35.0,30.8,15.83,19.17,2.42,4.28,4.6,41245.96,292.52,84.4,5.67,2.08,81.72,16
+RST-029,Crust & Mozzarella,Hyderabad,Jubilee Hills,Pizza & Italian,Premium,Gold,1,154,9,145,133,12,122,23,6,36.63,33.7,18.86,17.77,1.94,4.32,4.62,164374.79,1133.62,84.14,4.14,5.84,81.41,17
+RST-002,Truffles Craft Burgers,Bengaluru,Indiranagar,Burgers & Fast Food,Mid-Range,Gold,1,166,1,165,150,15,130,35,17,37.33,32.1,18.82,18.51,3.44,4.51,4.58,99850.34,605.15,78.79,10.3,0.6,81.18,18
+RST-023,NutriBowl Studio,Mumbai,Worli,Healthy & Bowls,Premium,Gold,1,170,3,167,154,13,133,34,9,35.84,32.9,16.24,19.6,2.31,4.41,4.63,198838.55,1190.65,79.64,5.39,1.76,81.03,19
+RST-012,Noodle House Express,Delhi NCR,Gurugram CyberHub,Chinese & Asian,Mid-Range,Gold,1,157,6,151,137,14,126,25,8,36.01,31.9,18.15,17.86,2.59,4.28,4.61,88214.14,584.2,83.44,5.3,3.82,81.0,20
+RST-035,Koregaon Pizza Oven,Pune,Koregaon Park,Pizza & Italian,Premium,Gold,1,150,5,145,130,15,113,32,7,35.34,32.8,17.38,17.96,2.16,4.4,4.61,166312.89,1146.99,77.93,4.83,3.33,80.52,21
+RST-006,GreenFork Salad Bar,Bengaluru,HSR Layout,Healthy & Bowls,Mid-Range,Gold,1,141,2,139,127,12,109,30,9,35.32,31.5,15.17,20.14,2.65,4.36,4.64,84629.79,608.85,78.42,6.47,1.42,80.3,22
+RST-009,Karim's Heritage Grill,Delhi NCR,Connaught Place,Biryani & Mughlai,Mid-Range,Gold,1,135,2,133,122,11,103,30,9,37.4,33.8,19.17,18.23,2.59,4.44,4.57,78115.37,587.33,77.44,6.77,1.48,79.98,23
+RST-020,Mainland Bao & Dimsum,Mumbai,Lower Parel,Chinese & Asian,Premium,Gold,1,145,6,139,133,6,107,32,5,36.8,34.6,18.68,18.12,1.68,4.41,4.63,160837.03,1157.1,76.98,3.6,4.14,79.74,24
+RST-039,Pure Harvest Bowls,Pune,Viman Nagar,Healthy & Bowls,Mid-Range,Silver,1,108,3,105,99,6,86,19,6,35.92,32.2,17.97,17.95,2.21,4.18,4.61,61096.6,581.87,81.9,5.71,2.78,79.5,25
+RST-037,Maratha Spice Kitchen,Pune,Kothrud,North Indian,Mid-Range,Silver,1,112,2,110,100,10,82,28,4,38.35,36.2,20.29,18.06,1.99,4.05,4.65,63248.68,574.99,74.55,3.64,1.79,74.71,26
+RST-022,Urban Burger Lab,Mumbai,Bandra West,Burgers & Fast Food,Mid-Range,Silver,1,101,3,98,91,7,71,27,6,38.2,35.0,19.46,18.74,2.83,4.04,4.57,58620.61,598.17,72.45,6.12,2.97,73.93,27
+RST-011,Punjab Zaika Dhaba,Delhi NCR,Rajouri Garden,North Indian,Budget,Silver,1,108,1,107,96,11,79,28,7,38.99,36.7,20.77,18.22,2.5,3.95,4.6,32123.4,300.22,73.83,6.54,0.93,73.22,28
+RST-017,Bademiya Kebab Trail,Mumbai,Colaba,Biryani & Mughlai,Mid-Range,Silver,1,102,0,102,91,11,72,30,10,41.06,37.2,21.8,19.26,4.12,4.04,4.53,62115.85,608.98,70.59,9.8,0.0,72.21,29
+RST-034,SP's Dum Biryani,Pune,Sadashiv Peth,Biryani & Mughlai,Mid-Range,Silver,1,103,2,101,97,4,64,37,9,39.76,37.3,20.7,19.06,2.91,4.14,4.59,57691.75,571.21,63.37,8.91,1.94,71.17,30
+RST-013,Napoli Slice Co.,Delhi NCR,Hauz Khas,Pizza & Italian,Premium,Silver,1,96,4,92,80,12,58,34,6,40.78,38.95,22.84,17.94,3.35,4.05,4.58,109518.32,1190.42,63.04,6.52,4.17,69.77,31
+RST-005,Toscano Woodfire Pizza,Bengaluru,MG Road,Pizza & Italian,Premium,Silver,1,97,4,93,86,7,59,34,11,42.87,38.8,24.19,18.67,4.63,4.08,4.51,100348.53,1079.02,63.44,11.83,4.12,69.43,32
+RST-030,Grill House Burgers,Hyderabad,Kondapur,Burgers & Fast Food,Budget,Silver,1,112,3,109,103,6,70,39,7,39.99,36.8,21.27,18.71,3.14,3.92,4.57,32439.19,297.61,64.22,6.42,2.68,69.18,33
+RST-027,Deccan Spice Pot,Hyderabad,Gachibowli,North Indian,Mid-Range,Silver,1,95,1,94,87,7,58,36,7,40.93,38.6,21.56,19.37,3.19,3.87,4.55,54497.45,579.76,61.7,7.45,1.05,67.45,34
+RST-004,Wok & Dragon Bowl,Bengaluru,Whitefield,Chinese & Asian,Mid-Range,Silver,1,103,2,101,92,9,56,45,12,43.95,40.9,24.51,19.44,4.58,3.74,4.53,61043.38,604.39,55.45,11.88,1.94,62.83,35
+RST-036,Wokhei Express,Pune,Hinjewadi,Chinese & Asian,Budget,Standard,1,80,3,77,69,8,39,38,13,45.59,42.4,27.12,18.47,5.46,3.62,4.51,24955.66,324.1,50.65,16.88,3.75,59.33,36
+RST-014,Smash Patty Co.,Delhi NCR,Noida Sec 18,Burgers & Fast Food,Budget,Standard,1,58,2,56,51,5,23,33,8,46.45,42.7,27.1,19.35,7.16,3.58,4.47,17098.58,305.33,41.07,14.29,3.45,55.26,37
+RST-008,Tandoor Junction,Bengaluru,Marathahalli,North Indian,Budget,Standard,1,51,4,47,44,3,19,28,9,48.67,43.7,31.02,17.65,8.74,3.35,4.47,14569.85,310.0,40.43,19.15,7.84,51.9,38
+RST-028,Bamboo Schezwan Wok,Hyderabad,Madhapur,Chinese & Asian,Budget,Standard,1,65,3,62,57,5,24,38,10,47.57,45.75,29.16,18.41,7.51,3.28,4.38,17718.02,285.77,38.71,16.13,4.62,51.01,39
+RST-021,Punjabi Tadka Hub,Mumbai,Powai,North Indian,Budget,Standard,1,59,2,57,51,6,16,41,10,50.64,45.6,31.24,19.4,9.75,3.25,4.41,17304.95,303.6,28.07,17.54,3.39,45.83,40

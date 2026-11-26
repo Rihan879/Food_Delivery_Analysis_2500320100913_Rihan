@@ -1,0 +1,41 @@
+restaurant_id,restaurant_name,city,zone,cuisine_type,price_tier,partner_tier,is_active
+RST-001,Meghana Spice Kitchen,Bengaluru,Koramangala,Biryani & Mughlai,Mid-Range,Gold,1
+RST-002,Truffles Craft Burgers,Bengaluru,Indiranagar,Burgers & Fast Food,Mid-Range,Gold,1
+RST-003,Udupi Darshini Express,Bengaluru,Jayanagar,South Indian,Budget,Gold,1
+RST-004,Wok & Dragon Bowl,Bengaluru,Whitefield,Chinese & Asian,Mid-Range,Silver,1
+RST-005,Toscano Woodfire Pizza,Bengaluru,MG Road,Pizza & Italian,Premium,Silver,1
+RST-006,GreenFork Salad Bar,Bengaluru,HSR Layout,Healthy & Bowls,Mid-Range,Gold,1
+RST-007,Belgian Waffle & Brew,Bengaluru,Indiranagar,Desserts & Cafe,Budget,Silver,1
+RST-008,Tandoor Junction,Bengaluru,Marathahalli,North Indian,Budget,Standard,1
+RST-009,Karim's Heritage Grill,Delhi NCR,Connaught Place,Biryani & Mughlai,Mid-Range,Gold,1
+RST-010,Sagar Ratna Royal,Delhi NCR,Saket,South Indian,Mid-Range,Gold,1
+RST-011,Punjab Zaika Dhaba,Delhi NCR,Rajouri Garden,North Indian,Budget,Silver,1
+RST-012,Noodle House Express,Delhi NCR,Gurugram CyberHub,Chinese & Asian,Mid-Range,Gold,1
+RST-013,Napoli Slice Co.,Delhi NCR,Hauz Khas,Pizza & Italian,Premium,Silver,1
+RST-014,Smash Patty Co.,Delhi NCR,Noida Sec 18,Burgers & Fast Food,Budget,Standard,1
+RST-015,FitBite Protein Kitchen,Delhi NCR,Gurugram DLF,Healthy & Bowls,Premium,Gold,1
+RST-016,Kesar Sweet & Chai,Delhi NCR,Lajpat Nagar,Desserts & Cafe,Budget,Silver,1
+RST-017,Bademiya Kebab Trail,Mumbai,Colaba,Biryani & Mughlai,Mid-Range,Silver,1
+RST-018,Bombay Coastal Curry,Mumbai,Bandra West,South Indian,Premium,Gold,1
+RST-019,Joey's Artisan Pizza,Mumbai,Andheri West,Pizza & Italian,Mid-Range,Gold,1
+RST-020,Mainland Bao & Dimsum,Mumbai,Lower Parel,Chinese & Asian,Premium,Gold,1
+RST-021,Punjabi Tadka Hub,Mumbai,Powai,North Indian,Budget,Standard,1
+RST-022,Urban Burger Lab,Mumbai,Bandra West,Burgers & Fast Food,Mid-Range,Silver,1
+RST-023,NutriBowl Studio,Mumbai,Worli,Healthy & Bowls,Premium,Gold,1
+RST-024,Theobroma Cocoa House,Mumbai,Juhu,Desserts & Cafe,Mid-Range,Gold,1
+RST-025,Paradise Royal Biryani,Hyderabad,Secunderabad,Biryani & Mughlai,Mid-Range,Gold,1
+RST-026,Chutneys Tiffin House,Hyderabad,Banjara Hills,South Indian,Budget,Gold,1
+RST-027,Deccan Spice Pot,Hyderabad,Gachibowli,North Indian,Mid-Range,Silver,1
+RST-028,Bamboo Schezwan Wok,Hyderabad,Madhapur,Chinese & Asian,Budget,Standard,1
+RST-029,Crust & Mozzarella,Hyderabad,Jubilee Hills,Pizza & Italian,Premium,Gold,1
+RST-030,Grill House Burgers,Hyderabad,Kondapur,Burgers & Fast Food,Budget,Silver,1
+RST-031,Millet & Greens Cafe,Hyderabad,Banjara Hills,Healthy & Bowls,Mid-Range,Gold,1
+RST-032,Concu Pastry Atelier,Hyderabad,Jubilee Hills,Desserts & Cafe,Premium,Gold,1
+RST-033,Vaishali Heritage Dosa,Pune,FC Road,South Indian,Budget,Gold,1
+RST-034,SP's Dum Biryani,Pune,Sadashiv Peth,Biryani & Mughlai,Mid-Range,Silver,1
+RST-035,Koregaon Pizza Oven,Pune,Koregaon Park,Pizza & Italian,Premium,Gold,1
+RST-036,Wokhei Express,Pune,Hinjewadi,Chinese & Asian,Budget,Standard,1
+RST-037,Maratha Spice Kitchen,Pune,Kothrud,North Indian,Mid-Range,Silver,1
+RST-038,Camp Burger Co.,Pune,Camp,Burgers & Fast Food,Budget,Gold,1
+RST-039,Pure Harvest Bowls,Pune,Viman Nagar,Healthy & Bowls,Mid-Range,Silver,1
+RST-040,Kayani Bakery & Cafe,Pune,Camp,Desserts & Cafe,Budget,Gold,1

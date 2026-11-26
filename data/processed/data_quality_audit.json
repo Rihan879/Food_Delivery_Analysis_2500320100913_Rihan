@@ -1,0 +1,22 @@
+{
+  "raw_row_count": 5090,
+  "string_format_drift_fixed": 113,
+  "mixed_date_format_rows_fixed": 152,
+  "exact_or_id_duplicates_removed": 75,
+  "near_duplicates_removed": 15,
+  "total_duplicates_removed": 90,
+  "dirty_rating_tokens_cleaned": 30,
+  "out_of_range_customer_ratings_nullified": 20,
+  "out_of_range_delivery_ratings_nullified": 0,
+  "corrupt_delivery_time_rows_quarantined": 24,
+  "invalid_order_amount_rows_quarantined": 6,
+  "clean_total_orders": 4970,
+  "clean_completed_orders": 4836,
+  "clean_cancelled_orders": 134,
+  "clean_on_time_orders": 3745,
+  "clean_delayed_orders": 1091,
+  "clean_extreme_delay_orders_gt60m": 308,
+  "clean_completed_missing_customer_rating": 399,
+  "clean_completed_rated_orders": 4437,
+  "total_quarantined_rows": 120
+}

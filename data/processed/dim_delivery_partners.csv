@@ -1,0 +1,161 @@
+partner_id,partner_name,vehicle_type,experience_months,partner_base_city
+RDR-001,Sameer Singh,Scooter,53,Bengaluru
+RDR-002,Aarav Verma,Scooter,53,Delhi NCR
+RDR-003,Aditya Joshi,Scooter,3,Mumbai
+RDR-004,Vivaan Joshi,Scooter,41,Hyderabad
+RDR-005,Nikhil Das,EV Scooter,33,Pune
+RDR-006,Deepak Gupta,EV Scooter,33,Bengaluru
+RDR-007,Aarav Verma,EV Scooter,4,Delhi NCR
+RDR-008,Rohan Gupta,Bike,30,Mumbai
+RDR-009,Vikram Sharma,Scooter,27,Hyderabad
+RDR-010,Imran Joshi,Bike,11,Pune
+RDR-011,Vivaan Khan,Bike,37,Bengaluru
+RDR-012,Vivaan Patel,EV Scooter,48,Delhi NCR
+RDR-013,Pooja Verma,Bike,12,Mumbai
+RDR-014,Kabir Reddy,Scooter,38,Hyderabad
+RDR-015,Aarav Sharma,Bike,38,Pune
+RDR-016,Ananya Sharma,Bike,39,Bengaluru
+RDR-017,Neha Reddy,EV Scooter,53,Delhi NCR
+RDR-018,Kabir Khan,Scooter,41,Mumbai
+RDR-019,Karan Kulkarni,Scooter,6,Hyderabad
+RDR-020,Arjun Yadav,Scooter,29,Pune
+RDR-021,Pooja Kulkarni,EV Scooter,34,Bengaluru
+RDR-022,Aarav Patel,Bike,6,Delhi NCR
+RDR-023,Arjun Reddy,Bike,9,Mumbai
+RDR-024,Priya Khan,EV Scooter,11,Hyderabad
+RDR-025,Aarav Das,EV Scooter,45,Pune
+RDR-026,Imran Sharma,Bike,5,Bengaluru
+RDR-027,Pooja Reddy,Bike,22,Delhi NCR
+RDR-028,Aditya Singh,Bike,12,Mumbai
+RDR-029,Deepak Verma,Scooter,45,Hyderabad
+RDR-030,Karan Verma,EV Scooter,21,Pune
+RDR-031,Sameer Patel,Scooter,6,Bengaluru
+RDR-032,Deepak Singh,Bike,47,Delhi NCR
+RDR-033,Rohan Joshi,Bike,18,Mumbai
+RDR-034,Neha Reddy,EV Scooter,5,Hyderabad
+RDR-035,Vivaan Das,EV Scooter,2,Pune
+RDR-036,Vivaan Verma,EV Scooter,46,Bengaluru
+RDR-037,Vivaan Singh,Bike,48,Delhi NCR
+RDR-038,Suresh Singh,Bike,46,Mumbai
+RDR-039,Farhan Gupta,Scooter,16,Hyderabad
+RDR-040,Ananya Das,Scooter,27,Pune
+RDR-041,Priya Das,Bike,31,Bengaluru
+RDR-042,Vivaan Gupta,Scooter,4,Delhi NCR
+RDR-043,Sameer Kulkarni,Scooter,49,Mumbai
+RDR-044,Vivaan Nair,Bike,15,Hyderabad
+RDR-045,Suresh Khan,Scooter,15,Pune
+RDR-046,Farhan Reddy,Bike,18,Bengaluru
+RDR-047,Aditya Kulkarni,Bike,4,Delhi NCR
+RDR-048,Deepak Verma,Scooter,47,Mumbai
+RDR-049,Priya Verma,Scooter,52,Hyderabad
+RDR-050,Deepak Sharma,Bike,14,Pune
+RDR-051,Farhan Patel,Bike,17,Bengaluru
+RDR-052,Karan Joshi,Bike,53,Delhi NCR
+RDR-053,Deepak Nair,Bike,46,Mumbai
+RDR-054,Deepak Sharma,Bike,41,Hyderabad
+RDR-055,Pooja Das,Scooter,12,Pune
+RDR-056,Manoj Verma,Bike,15,Bengaluru
+RDR-057,Deepak Patel,Scooter,33,Delhi NCR
+RDR-058,Suresh Gupta,EV Scooter,43,Mumbai
+RDR-059,Kabir Singh,EV Scooter,12,Hyderabad
+RDR-060,Ananya Reddy,Bike,30,Pune
+RDR-061,Sameer Gupta,EV Scooter,30,Bengaluru
+RDR-062,Rohan Singh,Bike,52,Delhi NCR
+RDR-063,Aditya Nair,Scooter,20,Mumbai
+RDR-064,Aditya Sharma,Scooter,14,Hyderabad
+RDR-065,Aditya Verma,EV Scooter,41,Pune
+RDR-066,Priya Verma,EV Scooter,12,Bengaluru
+RDR-067,Imran Verma,EV Scooter,50,Delhi NCR
+RDR-068,Priya Yadav,Scooter,5,Mumbai
+RDR-069,Priya Gupta,EV Scooter,5,Hyderabad
+RDR-070,Suresh Reddy,Scooter,39,Pune
+RDR-071,Pooja Sharma,Scooter,11,Bengaluru
+RDR-072,Vikram Khan,Scooter,32,Delhi NCR
+RDR-073,Pooja Khan,EV Scooter,21,Mumbai
+RDR-074,Sameer Singh,Bike,10,Hyderabad
+RDR-075,Deepak Sharma,Scooter,45,Pune
+RDR-076,Ananya Singh,Bike,4,Bengaluru
+RDR-077,Sameer Yadav,Scooter,19,Delhi NCR
+RDR-078,Arjun Kulkarni,Scooter,39,Mumbai
+RDR-079,Manoj Sharma,Scooter,51,Hyderabad
+RDR-080,Aditya Reddy,Bike,33,Pune
+RDR-081,Ananya Singh,Scooter,52,Bengaluru
+RDR-082,Rahul Yadav,Bike,37,Delhi NCR
+RDR-083,Imran Gupta,Bike,2,Mumbai
+RDR-084,Pooja Yadav,Scooter,45,Hyderabad
+RDR-085,Vikram Gupta,Bike,39,Pune
+RDR-086,Rahul Singh,EV Scooter,46,Bengaluru
+RDR-087,Vivaan Kulkarni,Bike,19,Delhi NCR
+RDR-088,Rohan Nair,Bike,9,Mumbai
+RDR-089,Manoj Das,Bicycle,21,Hyderabad
+RDR-090,Kabir Nair,Bike,14,Pune
+RDR-091,Rahul Gupta,EV Scooter,46,Bengaluru
+RDR-092,Deepak Verma,EV Scooter,42,Delhi NCR
+RDR-093,Pooja Patel,Scooter,48,Mumbai
+RDR-094,Pooja Das,Bike,22,Hyderabad
+RDR-095,Manoj Das,EV Scooter,35,Pune
+RDR-096,Imran Kulkarni,Bike,30,Bengaluru
+RDR-097,Aarav Yadav,Scooter,12,Delhi NCR
+RDR-098,Suresh Kulkarni,Bicycle,37,Mumbai
+RDR-099,Vivaan Yadav,Bike,45,Hyderabad
+RDR-100,Vivaan Singh,EV Scooter,50,Pune
+RDR-101,Suresh Joshi,Scooter,47,Bengaluru
+RDR-102,Arjun Verma,Bike,23,Delhi NCR
+RDR-103,Priya Nair,Bike,18,Mumbai
+RDR-104,Neha Singh,Bike,9,Hyderabad
+RDR-105,Rohan Nair,Bike,20,Pune
+RDR-106,Farhan Yadav,Bike,31,Bengaluru
+RDR-107,Rohan Das,EV Scooter,24,Delhi NCR
+RDR-108,Neha Kulkarni,EV Scooter,49,Mumbai
+RDR-109,Nikhil Yadav,Scooter,29,Hyderabad
+RDR-110,Manoj Sharma,Scooter,35,Pune
+RDR-111,Deepak Patel,Bicycle,49,Bengaluru
+RDR-112,Karan Sharma,Bike,42,Delhi NCR
+RDR-113,Manoj Sharma,Scooter,18,Mumbai
+RDR-114,Priya Patel,Bike,24,Hyderabad
+RDR-115,Rahul Sharma,Scooter,48,Pune
+RDR-116,Nikhil Reddy,Bike,52,Bengaluru
+RDR-117,Manoj Patel,Bike,30,Delhi NCR
+RDR-118,Farhan Das,Scooter,27,Mumbai
+RDR-119,Sameer Das,Bike,30,Hyderabad
+RDR-120,Arjun Khan,Bike,3,Pune
+RDR-121,Nikhil Yadav,Bike,44,Bengaluru
+RDR-122,Kabir Singh,EV Scooter,37,Delhi NCR
+RDR-123,Rahul Khan,Scooter,18,Mumbai
+RDR-124,Suresh Yadav,Bike,4,Hyderabad
+RDR-125,Aarav Yadav,Bicycle,21,Pune
+RDR-126,Suresh Kulkarni,EV Scooter,30,Bengaluru
+RDR-127,Nikhil Reddy,Scooter,10,Delhi NCR
+RDR-128,Neha Verma,EV Scooter,38,Mumbai
+RDR-129,Aarav Reddy,EV Scooter,21,Hyderabad
+RDR-130,Imran Patel,Bike,45,Pune
+RDR-131,Vikram Gupta,Bike,33,Bengaluru
+RDR-132,Kabir Khan,Bike,19,Delhi NCR
+RDR-133,Farhan Yadav,Bike,46,Mumbai
+RDR-134,Ananya Verma,Scooter,48,Hyderabad
+RDR-135,Neha Khan,Bike,40,Pune
+RDR-136,Neha Das,Bike,6,Bengaluru
+RDR-137,Vikram Gupta,Bicycle,24,Delhi NCR
+RDR-138,Imran Kulkarni,Scooter,36,Mumbai
+RDR-139,Aditya Khan,Bike,7,Hyderabad
+RDR-140,Farhan Yadav,Bike,33,Pune
+RDR-141,Ananya Das,Bike,17,Bengaluru
+RDR-142,Karan Kulkarni,Scooter,44,Delhi NCR
+RDR-143,Suresh Reddy,Bike,9,Mumbai
+RDR-144,Deepak Kulkarni,EV Scooter,12,Hyderabad
+RDR-145,Ananya Gupta,EV Scooter,20,Pune
+RDR-146,Deepak Das,Bike,51,Bengaluru
+RDR-147,Vikram Joshi,Scooter,9,Delhi NCR
+RDR-148,Vivaan Reddy,Bike,31,Mumbai
+RDR-149,Vivaan Yadav,Bike,53,Hyderabad
+RDR-150,Manoj Yadav,EV Scooter,27,Pune
+RDR-151,Vikram Patel,Scooter,11,Bengaluru
+RDR-152,Kabir Kulkarni,Bike,26,Delhi NCR
+RDR-153,Imran Kulkarni,Bike,39,Mumbai
+RDR-154,Arjun Gupta,Scooter,41,Hyderabad
+RDR-155,Ananya Nair,Bike,45,Pune
+RDR-156,Aarav Yadav,EV Scooter,39,Bengaluru
+RDR-157,Pooja Patel,EV Scooter,5,Delhi NCR
+RDR-158,Rahul Joshi,EV Scooter,23,Mumbai
+RDR-159,Neha Patel,Scooter,49,Hyderabad
+RDR-160,Manoj Verma,Scooter,22,Pune

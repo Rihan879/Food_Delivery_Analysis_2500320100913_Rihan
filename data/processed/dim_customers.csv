@@ -1,0 +1,801 @@
+customer_id,customer_segment,city,membership_flag
+CUST-0001,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0002,VIP / Subscription,Hyderabad,Plus Member
+CUST-0003,Regular,Pune,Standard
+CUST-0004,VIP / Subscription,Bengaluru,Plus Member
+CUST-0005,Regular,Delhi NCR,Standard
+CUST-0006,Occasional,Hyderabad,Standard
+CUST-0007,Regular,Mumbai,Plus Member
+CUST-0008,VIP / Subscription,Mumbai,Plus Member
+CUST-0009,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0010,New,Pune,Standard
+CUST-0011,Regular,Mumbai,Plus Member
+CUST-0012,Regular,Hyderabad,Standard
+CUST-0013,New,Delhi NCR,Standard
+CUST-0014,Occasional,Bengaluru,Plus Member
+CUST-0015,Occasional,Bengaluru,Standard
+CUST-0016,Regular,Hyderabad,Standard
+CUST-0017,Regular,Hyderabad,Standard
+CUST-0018,Regular,Delhi NCR,Standard
+CUST-0019,Regular,Bengaluru,Plus Member
+CUST-0020,VIP / Subscription,Mumbai,Plus Member
+CUST-0021,Occasional,Hyderabad,Standard
+CUST-0022,Occasional,Bengaluru,Plus Member
+CUST-0023,Occasional,Mumbai,Standard
+CUST-0024,VIP / Subscription,Mumbai,Plus Member
+CUST-0025,Occasional,Mumbai,Standard
+CUST-0026,Regular,Delhi NCR,Plus Member
+CUST-0027,Regular,Hyderabad,Standard
+CUST-0028,Regular,Delhi NCR,Standard
+CUST-0029,Occasional,Mumbai,Standard
+CUST-0030,Occasional,Delhi NCR,Standard
+CUST-0031,Regular,Bengaluru,Plus Member
+CUST-0032,Occasional,Mumbai,Plus Member
+CUST-0033,Occasional,Bengaluru,Standard
+CUST-0034,Regular,Delhi NCR,Standard
+CUST-0035,Occasional,Delhi NCR,Plus Member
+CUST-0036,Regular,Pune,Standard
+CUST-0037,Occasional,Delhi NCR,Standard
+CUST-0038,VIP / Subscription,Hyderabad,Plus Member
+CUST-0039,Regular,Delhi NCR,Plus Member
+CUST-0040,New,Delhi NCR,Plus Member
+CUST-0041,Regular,Mumbai,Plus Member
+CUST-0042,VIP / Subscription,Hyderabad,Plus Member
+CUST-0043,Occasional,Delhi NCR,Standard
+CUST-0044,Occasional,Mumbai,Plus Member
+CUST-0045,Regular,Bengaluru,Standard
+CUST-0046,Regular,Bengaluru,Plus Member
+CUST-0047,Occasional,Bengaluru,Standard
+CUST-0048,Occasional,Delhi NCR,Standard
+CUST-0049,Regular,Pune,Standard
+CUST-0050,VIP / Subscription,Bengaluru,Plus Member
+CUST-0051,Occasional,Mumbai,Standard
+CUST-0052,Occasional,Mumbai,Standard
+CUST-0053,Regular,Mumbai,Standard
+CUST-0054,Regular,Hyderabad,Standard
+CUST-0055,Regular,Mumbai,Plus Member
+CUST-0056,Occasional,Delhi NCR,Standard
+CUST-0057,Occasional,Hyderabad,Plus Member
+CUST-0058,New,Bengaluru,Plus Member
+CUST-0059,Occasional,Delhi NCR,Standard
+CUST-0060,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0061,New,Delhi NCR,Standard
+CUST-0062,Regular,Pune,Plus Member
+CUST-0063,Regular,Delhi NCR,Standard
+CUST-0064,VIP / Subscription,Hyderabad,Plus Member
+CUST-0065,VIP / Subscription,Pune,Plus Member
+CUST-0066,Occasional,Delhi NCR,Standard
+CUST-0067,Occasional,Delhi NCR,Plus Member
+CUST-0068,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0069,New,Delhi NCR,Plus Member
+CUST-0070,VIP / Subscription,Bengaluru,Plus Member
+CUST-0071,Regular,Mumbai,Standard
+CUST-0072,Regular,Delhi NCR,Standard
+CUST-0073,New,Mumbai,Plus Member
+CUST-0074,Regular,Bengaluru,Plus Member
+CUST-0075,Occasional,Bengaluru,Standard
+CUST-0076,Occasional,Mumbai,Plus Member
+CUST-0077,VIP / Subscription,Hyderabad,Plus Member
+CUST-0078,Occasional,Bengaluru,Plus Member
+CUST-0079,New,Delhi NCR,Standard
+CUST-0080,Occasional,Mumbai,Standard
+CUST-0081,Regular,Pune,Plus Member
+CUST-0082,Occasional,Mumbai,Plus Member
+CUST-0083,Regular,Delhi NCR,Standard
+CUST-0084,Occasional,Pune,Standard
+CUST-0085,Occasional,Hyderabad,Plus Member
+CUST-0086,Regular,Hyderabad,Standard
+CUST-0087,Regular,Mumbai,Standard
+CUST-0088,VIP / Subscription,Mumbai,Plus Member
+CUST-0089,Regular,Delhi NCR,Standard
+CUST-0090,Occasional,Pune,Standard
+CUST-0091,Regular,Bengaluru,Standard
+CUST-0092,VIP / Subscription,Bengaluru,Plus Member
+CUST-0093,Regular,Mumbai,Plus Member
+CUST-0094,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0095,Regular,Pune,Plus Member
+CUST-0096,Regular,Bengaluru,Plus Member
+CUST-0097,Regular,Bengaluru,Plus Member
+CUST-0098,Regular,Mumbai,Standard
+CUST-0099,Regular,Delhi NCR,Standard
+CUST-0100,VIP / Subscription,Hyderabad,Plus Member
+CUST-0101,Regular,Bengaluru,Standard
+CUST-0102,Regular,Mumbai,Standard
+CUST-0103,Regular,Delhi NCR,Standard
+CUST-0104,Regular,Hyderabad,Plus Member
+CUST-0105,New,Bengaluru,Standard
+CUST-0106,New,Pune,Standard
+CUST-0107,VIP / Subscription,Mumbai,Plus Member
+CUST-0108,VIP / Subscription,Bengaluru,Plus Member
+CUST-0109,Occasional,Mumbai,Standard
+CUST-0110,Occasional,Delhi NCR,Standard
+CUST-0111,Regular,Bengaluru,Standard
+CUST-0112,Regular,Bengaluru,Standard
+CUST-0113,Regular,Delhi NCR,Standard
+CUST-0114,Occasional,Delhi NCR,Standard
+CUST-0115,New,Mumbai,Standard
+CUST-0116,Occasional,Hyderabad,Standard
+CUST-0117,VIP / Subscription,Mumbai,Plus Member
+CUST-0118,Occasional,Delhi NCR,Standard
+CUST-0119,Regular,Hyderabad,Standard
+CUST-0120,Regular,Mumbai,Plus Member
+CUST-0121,Occasional,Bengaluru,Standard
+CUST-0122,Regular,Pune,Standard
+CUST-0123,Occasional,Hyderabad,Standard
+CUST-0124,New,Delhi NCR,Standard
+CUST-0125,Regular,Mumbai,Plus Member
+CUST-0126,Occasional,Mumbai,Standard
+CUST-0127,Occasional,Hyderabad,Standard
+CUST-0128,Occasional,Mumbai,Standard
+CUST-0129,Regular,Bengaluru,Plus Member
+CUST-0130,Occasional,Delhi NCR,Standard
+CUST-0131,Occasional,Delhi NCR,Standard
+CUST-0132,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0133,Regular,Delhi NCR,Plus Member
+CUST-0134,Regular,Pune,Standard
+CUST-0135,Regular,Hyderabad,Standard
+CUST-0136,New,Hyderabad,Standard
+CUST-0137,Regular,Pune,Standard
+CUST-0138,New,Bengaluru,Standard
+CUST-0139,Occasional,Bengaluru,Standard
+CUST-0140,Occasional,Bengaluru,Standard
+CUST-0141,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0142,Regular,Delhi NCR,Standard
+CUST-0143,New,Hyderabad,Plus Member
+CUST-0144,New,Pune,Standard
+CUST-0145,VIP / Subscription,Bengaluru,Plus Member
+CUST-0146,New,Mumbai,Standard
+CUST-0147,Regular,Pune,Plus Member
+CUST-0148,Regular,Bengaluru,Standard
+CUST-0149,Regular,Pune,Standard
+CUST-0150,Regular,Bengaluru,Plus Member
+CUST-0151,Occasional,Hyderabad,Standard
+CUST-0152,VIP / Subscription,Bengaluru,Plus Member
+CUST-0153,VIP / Subscription,Pune,Plus Member
+CUST-0154,VIP / Subscription,Hyderabad,Plus Member
+CUST-0155,VIP / Subscription,Bengaluru,Plus Member
+CUST-0156,Regular,Bengaluru,Standard
+CUST-0157,VIP / Subscription,Mumbai,Plus Member
+CUST-0158,VIP / Subscription,Bengaluru,Plus Member
+CUST-0159,Occasional,Bengaluru,Standard
+CUST-0160,Occasional,Pune,Standard
+CUST-0161,Regular,Mumbai,Plus Member
+CUST-0162,VIP / Subscription,Hyderabad,Plus Member
+CUST-0163,Regular,Bengaluru,Plus Member
+CUST-0164,New,Delhi NCR,Standard
+CUST-0165,Occasional,Mumbai,Plus Member
+CUST-0166,New,Delhi NCR,Standard
+CUST-0167,Occasional,Mumbai,Standard
+CUST-0168,Regular,Mumbai,Standard
+CUST-0169,Occasional,Bengaluru,Plus Member
+CUST-0170,Regular,Delhi NCR,Standard
+CUST-0171,Occasional,Mumbai,Standard
+CUST-0172,Regular,Bengaluru,Standard
+CUST-0173,Regular,Bengaluru,Standard
+CUST-0174,Occasional,Bengaluru,Standard
+CUST-0175,Occasional,Hyderabad,Standard
+CUST-0176,Occasional,Delhi NCR,Standard
+CUST-0177,Occasional,Delhi NCR,Standard
+CUST-0178,Regular,Mumbai,Standard
+CUST-0179,VIP / Subscription,Pune,Plus Member
+CUST-0180,Occasional,Mumbai,Standard
+CUST-0181,Regular,Hyderabad,Standard
+CUST-0182,Regular,Bengaluru,Standard
+CUST-0183,Regular,Delhi NCR,Standard
+CUST-0184,Regular,Delhi NCR,Standard
+CUST-0185,Regular,Hyderabad,Standard
+CUST-0186,Regular,Bengaluru,Standard
+CUST-0187,Regular,Delhi NCR,Standard
+CUST-0188,New,Hyderabad,Standard
+CUST-0189,Occasional,Hyderabad,Standard
+CUST-0190,Occasional,Bengaluru,Plus Member
+CUST-0191,Occasional,Bengaluru,Plus Member
+CUST-0192,VIP / Subscription,Pune,Plus Member
+CUST-0193,Occasional,Hyderabad,Standard
+CUST-0194,Regular,Delhi NCR,Standard
+CUST-0195,Regular,Hyderabad,Standard
+CUST-0196,Occasional,Bengaluru,Plus Member
+CUST-0197,New,Bengaluru,Standard
+CUST-0198,Regular,Mumbai,Standard
+CUST-0199,Occasional,Bengaluru,Standard
+CUST-0200,VIP / Subscription,Mumbai,Plus Member
+CUST-0201,Occasional,Mumbai,Standard
+CUST-0202,Regular,Delhi NCR,Standard
+CUST-0203,Regular,Hyderabad,Standard
+CUST-0204,VIP / Subscription,Hyderabad,Plus Member
+CUST-0205,Occasional,Pune,Standard
+CUST-0206,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0207,Occasional,Mumbai,Plus Member
+CUST-0208,Regular,Pune,Standard
+CUST-0209,Regular,Delhi NCR,Plus Member
+CUST-0210,Regular,Pune,Standard
+CUST-0211,Regular,Mumbai,Plus Member
+CUST-0212,Regular,Hyderabad,Standard
+CUST-0213,New,Mumbai,Standard
+CUST-0214,VIP / Subscription,Pune,Plus Member
+CUST-0215,Occasional,Pune,Standard
+CUST-0216,VIP / Subscription,Bengaluru,Plus Member
+CUST-0217,Occasional,Delhi NCR,Standard
+CUST-0218,Occasional,Pune,Standard
+CUST-0219,Regular,Hyderabad,Standard
+CUST-0220,Regular,Bengaluru,Plus Member
+CUST-0221,VIP / Subscription,Mumbai,Plus Member
+CUST-0222,New,Mumbai,Standard
+CUST-0223,Regular,Hyderabad,Plus Member
+CUST-0224,Occasional,Hyderabad,Standard
+CUST-0225,VIP / Subscription,Bengaluru,Plus Member
+CUST-0226,Regular,Bengaluru,Plus Member
+CUST-0227,Occasional,Hyderabad,Standard
+CUST-0228,VIP / Subscription,Hyderabad,Plus Member
+CUST-0229,VIP / Subscription,Bengaluru,Plus Member
+CUST-0230,Regular,Mumbai,Standard
+CUST-0231,Regular,Mumbai,Standard
+CUST-0232,Regular,Delhi NCR,Standard
+CUST-0233,Occasional,Bengaluru,Standard
+CUST-0234,Regular,Hyderabad,Standard
+CUST-0235,Occasional,Delhi NCR,Standard
+CUST-0236,VIP / Subscription,Bengaluru,Plus Member
+CUST-0237,Regular,Delhi NCR,Standard
+CUST-0238,VIP / Subscription,Pune,Plus Member
+CUST-0239,Regular,Delhi NCR,Plus Member
+CUST-0240,Occasional,Pune,Standard
+CUST-0241,Occasional,Delhi NCR,Standard
+CUST-0242,Occasional,Bengaluru,Standard
+CUST-0243,Regular,Bengaluru,Plus Member
+CUST-0244,Regular,Mumbai,Standard
+CUST-0245,Regular,Pune,Standard
+CUST-0246,Occasional,Delhi NCR,Standard
+CUST-0247,Regular,Delhi NCR,Standard
+CUST-0248,Occasional,Hyderabad,Standard
+CUST-0249,Occasional,Delhi NCR,Standard
+CUST-0250,Regular,Bengaluru,Standard
+CUST-0251,Regular,Mumbai,Standard
+CUST-0252,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0253,Occasional,Pune,Standard
+CUST-0254,VIP / Subscription,Pune,Plus Member
+CUST-0255,VIP / Subscription,Bengaluru,Plus Member
+CUST-0256,Occasional,Bengaluru,Standard
+CUST-0257,New,Mumbai,Standard
+CUST-0258,Regular,Pune,Plus Member
+CUST-0259,Regular,Delhi NCR,Plus Member
+CUST-0260,Regular,Mumbai,Standard
+CUST-0261,Regular,Bengaluru,Standard
+CUST-0262,Regular,Hyderabad,Plus Member
+CUST-0263,Regular,Delhi NCR,Standard
+CUST-0264,Regular,Bengaluru,Standard
+CUST-0265,Regular,Mumbai,Standard
+CUST-0266,Regular,Delhi NCR,Standard
+CUST-0267,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0268,Regular,Delhi NCR,Standard
+CUST-0269,Occasional,Bengaluru,Standard
+CUST-0270,New,Bengaluru,Standard
+CUST-0271,Occasional,Bengaluru,Plus Member
+CUST-0272,Regular,Pune,Plus Member
+CUST-0273,Regular,Bengaluru,Plus Member
+CUST-0274,Occasional,Delhi NCR,Standard
+CUST-0275,Occasional,Hyderabad,Plus Member
+CUST-0276,VIP / Subscription,Mumbai,Plus Member
+CUST-0277,Regular,Hyderabad,Standard
+CUST-0278,Regular,Pune,Standard
+CUST-0279,Occasional,Pune,Standard
+CUST-0280,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0281,VIP / Subscription,Mumbai,Plus Member
+CUST-0282,Regular,Delhi NCR,Standard
+CUST-0283,Regular,Bengaluru,Standard
+CUST-0284,Regular,Bengaluru,Standard
+CUST-0285,Occasional,Hyderabad,Standard
+CUST-0286,VIP / Subscription,Mumbai,Plus Member
+CUST-0287,Regular,Bengaluru,Standard
+CUST-0288,Regular,Mumbai,Standard
+CUST-0289,Regular,Bengaluru,Standard
+CUST-0290,Occasional,Bengaluru,Standard
+CUST-0291,VIP / Subscription,Mumbai,Plus Member
+CUST-0292,Occasional,Delhi NCR,Plus Member
+CUST-0293,Occasional,Delhi NCR,Standard
+CUST-0294,VIP / Subscription,Bengaluru,Plus Member
+CUST-0295,Occasional,Bengaluru,Standard
+CUST-0296,Regular,Mumbai,Standard
+CUST-0297,Regular,Mumbai,Standard
+CUST-0298,Occasional,Hyderabad,Standard
+CUST-0299,Regular,Mumbai,Plus Member
+CUST-0300,VIP / Subscription,Mumbai,Plus Member
+CUST-0301,Regular,Bengaluru,Standard
+CUST-0302,Regular,Hyderabad,Plus Member
+CUST-0303,New,Bengaluru,Plus Member
+CUST-0304,VIP / Subscription,Pune,Plus Member
+CUST-0305,Regular,Mumbai,Standard
+CUST-0306,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0307,Occasional,Hyderabad,Standard
+CUST-0308,VIP / Subscription,Mumbai,Plus Member
+CUST-0309,Regular,Pune,Standard
+CUST-0310,VIP / Subscription,Bengaluru,Plus Member
+CUST-0311,Regular,Hyderabad,Plus Member
+CUST-0312,New,Delhi NCR,Standard
+CUST-0313,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0314,Regular,Mumbai,Standard
+CUST-0315,Regular,Mumbai,Standard
+CUST-0316,Occasional,Bengaluru,Standard
+CUST-0317,Regular,Bengaluru,Plus Member
+CUST-0318,Occasional,Delhi NCR,Standard
+CUST-0319,Regular,Bengaluru,Standard
+CUST-0320,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0321,Regular,Bengaluru,Standard
+CUST-0322,Occasional,Delhi NCR,Plus Member
+CUST-0323,Occasional,Pune,Standard
+CUST-0324,Occasional,Bengaluru,Standard
+CUST-0325,Regular,Hyderabad,Standard
+CUST-0326,New,Pune,Standard
+CUST-0327,New,Bengaluru,Plus Member
+CUST-0328,Regular,Mumbai,Plus Member
+CUST-0329,VIP / Subscription,Mumbai,Plus Member
+CUST-0330,Occasional,Bengaluru,Standard
+CUST-0331,Regular,Hyderabad,Standard
+CUST-0332,Occasional,Delhi NCR,Standard
+CUST-0333,Regular,Hyderabad,Standard
+CUST-0334,Regular,Pune,Plus Member
+CUST-0335,VIP / Subscription,Bengaluru,Plus Member
+CUST-0336,Regular,Hyderabad,Plus Member
+CUST-0337,Regular,Delhi NCR,Standard
+CUST-0338,Occasional,Hyderabad,Standard
+CUST-0339,Regular,Mumbai,Standard
+CUST-0340,Regular,Bengaluru,Standard
+CUST-0341,VIP / Subscription,Hyderabad,Plus Member
+CUST-0342,Occasional,Mumbai,Standard
+CUST-0343,Occasional,Delhi NCR,Plus Member
+CUST-0344,Regular,Pune,Standard
+CUST-0345,New,Bengaluru,Standard
+CUST-0346,Regular,Delhi NCR,Plus Member
+CUST-0347,Regular,Pune,Standard
+CUST-0348,Occasional,Mumbai,Standard
+CUST-0349,Occasional,Bengaluru,Standard
+CUST-0350,VIP / Subscription,Hyderabad,Plus Member
+CUST-0351,Occasional,Bengaluru,Standard
+CUST-0352,Regular,Bengaluru,Standard
+CUST-0353,VIP / Subscription,Mumbai,Plus Member
+CUST-0354,VIP / Subscription,Hyderabad,Plus Member
+CUST-0355,Regular,Pune,Standard
+CUST-0356,Occasional,Bengaluru,Standard
+CUST-0357,Regular,Bengaluru,Standard
+CUST-0358,Regular,Bengaluru,Standard
+CUST-0359,Regular,Pune,Standard
+CUST-0360,Occasional,Mumbai,Standard
+CUST-0361,Occasional,Mumbai,Standard
+CUST-0362,Regular,Bengaluru,Standard
+CUST-0363,VIP / Subscription,Bengaluru,Plus Member
+CUST-0364,Regular,Pune,Standard
+CUST-0365,New,Mumbai,Standard
+CUST-0366,Regular,Pune,Standard
+CUST-0367,Occasional,Delhi NCR,Standard
+CUST-0368,Occasional,Mumbai,Standard
+CUST-0369,Regular,Mumbai,Standard
+CUST-0370,Regular,Delhi NCR,Plus Member
+CUST-0371,Regular,Mumbai,Standard
+CUST-0372,Occasional,Bengaluru,Standard
+CUST-0373,Regular,Hyderabad,Standard
+CUST-0374,Regular,Mumbai,Plus Member
+CUST-0375,Regular,Bengaluru,Standard
+CUST-0376,Occasional,Pune,Plus Member
+CUST-0377,Occasional,Hyderabad,Standard
+CUST-0378,Occasional,Delhi NCR,Standard
+CUST-0379,Regular,Pune,Standard
+CUST-0380,Occasional,Bengaluru,Standard
+CUST-0381,VIP / Subscription,Mumbai,Plus Member
+CUST-0382,Regular,Pune,Standard
+CUST-0383,Regular,Mumbai,Standard
+CUST-0384,Occasional,Delhi NCR,Standard
+CUST-0385,New,Pune,Standard
+CUST-0386,New,Hyderabad,Standard
+CUST-0387,VIP / Subscription,Mumbai,Plus Member
+CUST-0388,Regular,Delhi NCR,Standard
+CUST-0389,Regular,Delhi NCR,Standard
+CUST-0390,Regular,Bengaluru,Standard
+CUST-0391,VIP / Subscription,Bengaluru,Plus Member
+CUST-0392,Regular,Delhi NCR,Standard
+CUST-0393,VIP / Subscription,Bengaluru,Plus Member
+CUST-0394,VIP / Subscription,Bengaluru,Plus Member
+CUST-0395,Regular,Pune,Plus Member
+CUST-0396,Regular,Delhi NCR,Standard
+CUST-0397,New,Pune,Plus Member
+CUST-0398,Regular,Hyderabad,Standard
+CUST-0399,VIP / Subscription,Mumbai,Plus Member
+CUST-0400,Regular,Hyderabad,Plus Member
+CUST-0401,Regular,Mumbai,Standard
+CUST-0402,Occasional,Mumbai,Standard
+CUST-0403,New,Mumbai,Plus Member
+CUST-0404,Occasional,Pune,Standard
+CUST-0405,Occasional,Delhi NCR,Plus Member
+CUST-0406,Occasional,Delhi NCR,Standard
+CUST-0407,VIP / Subscription,Hyderabad,Plus Member
+CUST-0408,Regular,Delhi NCR,Standard
+CUST-0409,VIP / Subscription,Mumbai,Plus Member
+CUST-0410,VIP / Subscription,Bengaluru,Plus Member
+CUST-0411,VIP / Subscription,Bengaluru,Plus Member
+CUST-0412,Regular,Mumbai,Plus Member
+CUST-0413,Regular,Bengaluru,Standard
+CUST-0414,VIP / Subscription,Bengaluru,Plus Member
+CUST-0415,Occasional,Hyderabad,Plus Member
+CUST-0416,Regular,Pune,Standard
+CUST-0417,Occasional,Hyderabad,Plus Member
+CUST-0418,Regular,Hyderabad,Standard
+CUST-0419,VIP / Subscription,Mumbai,Plus Member
+CUST-0420,VIP / Subscription,Mumbai,Plus Member
+CUST-0421,Regular,Bengaluru,Plus Member
+CUST-0422,VIP / Subscription,Bengaluru,Plus Member
+CUST-0423,Regular,Bengaluru,Plus Member
+CUST-0424,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0425,New,Bengaluru,Standard
+CUST-0426,Regular,Delhi NCR,Standard
+CUST-0427,New,Pune,Plus Member
+CUST-0428,Regular,Mumbai,Standard
+CUST-0429,Occasional,Mumbai,Standard
+CUST-0430,VIP / Subscription,Hyderabad,Plus Member
+CUST-0431,Regular,Bengaluru,Standard
+CUST-0432,Occasional,Delhi NCR,Standard
+CUST-0433,VIP / Subscription,Hyderabad,Plus Member
+CUST-0434,Occasional,Delhi NCR,Standard
+CUST-0435,Occasional,Delhi NCR,Standard
+CUST-0436,Occasional,Bengaluru,Plus Member
+CUST-0437,Regular,Pune,Standard
+CUST-0438,Regular,Pune,Standard
+CUST-0439,Occasional,Pune,Plus Member
+CUST-0440,Regular,Mumbai,Plus Member
+CUST-0441,Occasional,Bengaluru,Plus Member
+CUST-0442,Regular,Delhi NCR,Plus Member
+CUST-0443,Regular,Pune,Standard
+CUST-0444,Regular,Bengaluru,Standard
+CUST-0445,Regular,Mumbai,Plus Member
+CUST-0446,VIP / Subscription,Pune,Plus Member
+CUST-0447,Regular,Bengaluru,Plus Member
+CUST-0448,Occasional,Bengaluru,Standard
+CUST-0449,VIP / Subscription,Hyderabad,Plus Member
+CUST-0450,Occasional,Pune,Plus Member
+CUST-0451,Regular,Delhi NCR,Standard
+CUST-0452,Occasional,Hyderabad,Plus Member
+CUST-0453,New,Mumbai,Standard
+CUST-0454,New,Delhi NCR,Standard
+CUST-0455,Occasional,Bengaluru,Standard
+CUST-0456,Regular,Bengaluru,Standard
+CUST-0457,Occasional,Delhi NCR,Standard
+CUST-0458,Regular,Mumbai,Standard
+CUST-0459,New,Delhi NCR,Standard
+CUST-0460,Regular,Mumbai,Standard
+CUST-0461,Occasional,Mumbai,Standard
+CUST-0462,Regular,Delhi NCR,Plus Member
+CUST-0463,Regular,Hyderabad,Standard
+CUST-0464,Regular,Mumbai,Standard
+CUST-0465,Regular,Hyderabad,Standard
+CUST-0466,Occasional,Mumbai,Plus Member
+CUST-0467,New,Delhi NCR,Standard
+CUST-0468,Occasional,Bengaluru,Plus Member
+CUST-0469,Occasional,Mumbai,Plus Member
+CUST-0470,VIP / Subscription,Hyderabad,Plus Member
+CUST-0471,Occasional,Mumbai,Plus Member
+CUST-0472,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0473,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0474,Occasional,Delhi NCR,Plus Member
+CUST-0475,VIP / Subscription,Mumbai,Plus Member
+CUST-0476,Occasional,Pune,Standard
+CUST-0477,VIP / Subscription,Bengaluru,Plus Member
+CUST-0478,Occasional,Pune,Standard
+CUST-0479,Regular,Hyderabad,Standard
+CUST-0480,Occasional,Pune,Standard
+CUST-0481,Regular,Delhi NCR,Standard
+CUST-0482,Regular,Hyderabad,Standard
+CUST-0483,Regular,Delhi NCR,Standard
+CUST-0484,Regular,Mumbai,Standard
+CUST-0485,Occasional,Bengaluru,Standard
+CUST-0486,Regular,Mumbai,Plus Member
+CUST-0487,Occasional,Mumbai,Plus Member
+CUST-0488,Regular,Bengaluru,Standard
+CUST-0489,Regular,Pune,Standard
+CUST-0490,VIP / Subscription,Pune,Plus Member
+CUST-0491,Regular,Mumbai,Standard
+CUST-0492,Occasional,Delhi NCR,Standard
+CUST-0493,Regular,Mumbai,Standard
+CUST-0494,New,Bengaluru,Standard
+CUST-0495,Regular,Pune,Plus Member
+CUST-0496,New,Hyderabad,Plus Member
+CUST-0497,Regular,Hyderabad,Plus Member
+CUST-0498,Occasional,Pune,Standard
+CUST-0499,Regular,Delhi NCR,Plus Member
+CUST-0500,New,Delhi NCR,Plus Member
+CUST-0501,Regular,Pune,Plus Member
+CUST-0502,VIP / Subscription,Hyderabad,Plus Member
+CUST-0503,VIP / Subscription,Pune,Plus Member
+CUST-0504,VIP / Subscription,Pune,Plus Member
+CUST-0505,Regular,Hyderabad,Standard
+CUST-0506,Occasional,Pune,Standard
+CUST-0507,Occasional,Mumbai,Standard
+CUST-0508,Regular,Delhi NCR,Standard
+CUST-0509,Regular,Bengaluru,Standard
+CUST-0510,Regular,Pune,Standard
+CUST-0511,Regular,Bengaluru,Plus Member
+CUST-0512,New,Bengaluru,Standard
+CUST-0513,New,Pune,Standard
+CUST-0514,Regular,Bengaluru,Plus Member
+CUST-0515,Regular,Mumbai,Standard
+CUST-0516,Occasional,Mumbai,Plus Member
+CUST-0517,VIP / Subscription,Mumbai,Plus Member
+CUST-0518,VIP / Subscription,Pune,Plus Member
+CUST-0519,Regular,Bengaluru,Standard
+CUST-0520,Regular,Pune,Standard
+CUST-0521,VIP / Subscription,Mumbai,Plus Member
+CUST-0522,Regular,Delhi NCR,Standard
+CUST-0523,Occasional,Delhi NCR,Standard
+CUST-0524,Occasional,Bengaluru,Standard
+CUST-0525,Regular,Bengaluru,Standard
+CUST-0526,Occasional,Mumbai,Standard
+CUST-0527,New,Mumbai,Standard
+CUST-0528,Regular,Bengaluru,Standard
+CUST-0529,Regular,Mumbai,Plus Member
+CUST-0530,New,Mumbai,Standard
+CUST-0531,Occasional,Bengaluru,Standard
+CUST-0532,Occasional,Hyderabad,Standard
+CUST-0533,Occasional,Hyderabad,Standard
+CUST-0534,Regular,Mumbai,Standard
+CUST-0535,New,Delhi NCR,Standard
+CUST-0536,VIP / Subscription,Mumbai,Plus Member
+CUST-0537,Occasional,Delhi NCR,Plus Member
+CUST-0538,VIP / Subscription,Bengaluru,Plus Member
+CUST-0539,Regular,Mumbai,Standard
+CUST-0540,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0541,Regular,Pune,Plus Member
+CUST-0542,Regular,Delhi NCR,Standard
+CUST-0543,VIP / Subscription,Hyderabad,Plus Member
+CUST-0544,Occasional,Bengaluru,Standard
+CUST-0545,Occasional,Bengaluru,Standard
+CUST-0546,Regular,Bengaluru,Standard
+CUST-0547,Occasional,Bengaluru,Standard
+CUST-0548,VIP / Subscription,Hyderabad,Plus Member
+CUST-0549,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0550,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0551,Regular,Bengaluru,Standard
+CUST-0552,Regular,Delhi NCR,Standard
+CUST-0553,Regular,Delhi NCR,Plus Member
+CUST-0554,Regular,Delhi NCR,Standard
+CUST-0555,Regular,Hyderabad,Standard
+CUST-0556,Occasional,Mumbai,Standard
+CUST-0557,New,Mumbai,Standard
+CUST-0558,New,Hyderabad,Standard
+CUST-0559,Regular,Bengaluru,Standard
+CUST-0560,Occasional,Delhi NCR,Standard
+CUST-0561,Occasional,Hyderabad,Plus Member
+CUST-0562,Regular,Hyderabad,Standard
+CUST-0563,New,Pune,Standard
+CUST-0564,Regular,Delhi NCR,Standard
+CUST-0565,Occasional,Pune,Standard
+CUST-0566,Occasional,Delhi NCR,Plus Member
+CUST-0567,Regular,Bengaluru,Standard
+CUST-0568,Regular,Hyderabad,Standard
+CUST-0569,Regular,Bengaluru,Standard
+CUST-0570,Regular,Pune,Plus Member
+CUST-0571,Occasional,Hyderabad,Standard
+CUST-0572,Regular,Pune,Standard
+CUST-0573,Regular,Delhi NCR,Standard
+CUST-0574,VIP / Subscription,Hyderabad,Plus Member
+CUST-0575,Regular,Hyderabad,Plus Member
+CUST-0576,Regular,Mumbai,Standard
+CUST-0577,Regular,Bengaluru,Standard
+CUST-0578,VIP / Subscription,Bengaluru,Plus Member
+CUST-0579,Regular,Hyderabad,Standard
+CUST-0580,Regular,Bengaluru,Standard
+CUST-0581,Occasional,Pune,Standard
+CUST-0582,Occasional,Pune,Standard
+CUST-0583,Regular,Pune,Standard
+CUST-0584,Occasional,Hyderabad,Plus Member
+CUST-0585,Occasional,Bengaluru,Plus Member
+CUST-0586,Occasional,Delhi NCR,Standard
+CUST-0587,New,Hyderabad,Standard
+CUST-0588,Regular,Delhi NCR,Plus Member
+CUST-0589,New,Delhi NCR,Standard
+CUST-0590,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0591,Regular,Bengaluru,Standard
+CUST-0592,VIP / Subscription,Bengaluru,Plus Member
+CUST-0593,New,Hyderabad,Standard
+CUST-0594,Regular,Bengaluru,Standard
+CUST-0595,Regular,Mumbai,Standard
+CUST-0596,Regular,Hyderabad,Standard
+CUST-0597,Occasional,Delhi NCR,Standard
+CUST-0598,Occasional,Hyderabad,Standard
+CUST-0599,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0600,Regular,Bengaluru,Standard
+CUST-0601,Occasional,Mumbai,Standard
+CUST-0602,VIP / Subscription,Pune,Plus Member
+CUST-0603,Regular,Hyderabad,Standard
+CUST-0604,Occasional,Bengaluru,Standard
+CUST-0605,New,Hyderabad,Standard
+CUST-0606,New,Delhi NCR,Standard
+CUST-0607,Occasional,Pune,Plus Member
+CUST-0608,Regular,Pune,Standard
+CUST-0609,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0610,New,Pune,Standard
+CUST-0611,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0612,Occasional,Mumbai,Standard
+CUST-0613,Regular,Bengaluru,Standard
+CUST-0614,Occasional,Mumbai,Plus Member
+CUST-0615,Regular,Pune,Plus Member
+CUST-0616,Regular,Pune,Plus Member
+CUST-0617,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0618,VIP / Subscription,Hyderabad,Plus Member
+CUST-0619,VIP / Subscription,Bengaluru,Plus Member
+CUST-0620,Occasional,Hyderabad,Standard
+CUST-0621,Regular,Bengaluru,Standard
+CUST-0622,Occasional,Mumbai,Standard
+CUST-0623,Occasional,Mumbai,Standard
+CUST-0624,Occasional,Bengaluru,Standard
+CUST-0625,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0626,Occasional,Bengaluru,Standard
+CUST-0627,New,Pune,Standard
+CUST-0628,Regular,Bengaluru,Plus Member
+CUST-0629,Regular,Bengaluru,Standard
+CUST-0630,Regular,Bengaluru,Standard
+CUST-0631,Occasional,Hyderabad,Standard
+CUST-0632,VIP / Subscription,Mumbai,Plus Member
+CUST-0633,Occasional,Hyderabad,Standard
+CUST-0634,Regular,Mumbai,Plus Member
+CUST-0635,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0636,Regular,Delhi NCR,Standard
+CUST-0637,Regular,Hyderabad,Standard
+CUST-0638,Regular,Hyderabad,Standard
+CUST-0639,Regular,Hyderabad,Standard
+CUST-0640,Regular,Mumbai,Standard
+CUST-0641,Occasional,Mumbai,Standard
+CUST-0642,Occasional,Bengaluru,Standard
+CUST-0643,Occasional,Hyderabad,Plus Member
+CUST-0644,Regular,Delhi NCR,Plus Member
+CUST-0645,Regular,Delhi NCR,Standard
+CUST-0646,Regular,Hyderabad,Standard
+CUST-0647,VIP / Subscription,Mumbai,Plus Member
+CUST-0648,Occasional,Mumbai,Standard
+CUST-0649,Occasional,Mumbai,Standard
+CUST-0650,Occasional,Bengaluru,Standard
+CUST-0651,Occasional,Pune,Standard
+CUST-0652,Occasional,Pune,Standard
+CUST-0653,Regular,Bengaluru,Plus Member
+CUST-0654,Regular,Delhi NCR,Standard
+CUST-0655,Occasional,Bengaluru,Standard
+CUST-0656,Regular,Pune,Plus Member
+CUST-0657,Occasional,Delhi NCR,Standard
+CUST-0658,Regular,Hyderabad,Standard
+CUST-0659,New,Mumbai,Standard
+CUST-0660,VIP / Subscription,Pune,Plus Member
+CUST-0661,Regular,Delhi NCR,Standard
+CUST-0662,Regular,Mumbai,Standard
+CUST-0663,New,Mumbai,Standard
+CUST-0664,VIP / Subscription,Pune,Plus Member
+CUST-0665,Regular,Mumbai,Standard
+CUST-0666,Regular,Delhi NCR,Standard
+CUST-0667,New,Pune,Standard
+CUST-0668,Regular,Delhi NCR,Standard
+CUST-0669,Occasional,Mumbai,Standard
+CUST-0670,Regular,Hyderabad,Standard
+CUST-0671,Regular,Bengaluru,Plus Member
+CUST-0672,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0673,Regular,Hyderabad,Standard
+CUST-0674,Regular,Delhi NCR,Plus Member
+CUST-0675,Occasional,Delhi NCR,Plus Member
+CUST-0676,Regular,Mumbai,Plus Member
+CUST-0677,VIP / Subscription,Bengaluru,Plus Member
+CUST-0678,Occasional,Delhi NCR,Standard
+CUST-0679,Regular,Hyderabad,Standard
+CUST-0680,Regular,Bengaluru,Standard
+CUST-0681,Occasional,Bengaluru,Plus Member
+CUST-0682,Occasional,Hyderabad,Standard
+CUST-0683,New,Mumbai,Standard
+CUST-0684,Occasional,Delhi NCR,Standard
+CUST-0685,Regular,Delhi NCR,Standard
+CUST-0686,Regular,Delhi NCR,Standard
+CUST-0687,Occasional,Hyderabad,Standard
+CUST-0688,Occasional,Bengaluru,Standard
+CUST-0689,Occasional,Delhi NCR,Plus Member
+CUST-0690,Regular,Delhi NCR,Standard
+CUST-0691,Regular,Hyderabad,Standard
+CUST-0692,Regular,Pune,Plus Member
+CUST-0693,New,Pune,Plus Member
+CUST-0694,VIP / Subscription,Pune,Plus Member
+CUST-0695,New,Pune,Standard
+CUST-0696,Regular,Hyderabad,Standard
+CUST-0697,Occasional,Delhi NCR,Standard
+CUST-0698,Regular,Hyderabad,Plus Member
+CUST-0699,Occasional,Hyderabad,Standard
+CUST-0700,Occasional,Delhi NCR,Standard
+CUST-0701,Occasional,Delhi NCR,Plus Member
+CUST-0702,Regular,Mumbai,Standard
+CUST-0703,Occasional,Bengaluru,Standard
+CUST-0704,Regular,Hyderabad,Standard
+CUST-0705,Occasional,Pune,Standard
+CUST-0706,Occasional,Pune,Plus Member
+CUST-0707,Regular,Mumbai,Standard
+CUST-0708,Regular,Mumbai,Standard
+CUST-0709,Regular,Delhi NCR,Standard
+CUST-0710,Occasional,Hyderabad,Standard
+CUST-0711,New,Mumbai,Plus Member
+CUST-0712,VIP / Subscription,Mumbai,Plus Member
+CUST-0713,Regular,Bengaluru,Standard
+CUST-0714,Regular,Delhi NCR,Plus Member
+CUST-0715,Regular,Delhi NCR,Standard
+CUST-0716,Regular,Bengaluru,Standard
+CUST-0717,Regular,Mumbai,Plus Member
+CUST-0718,Regular,Delhi NCR,Standard
+CUST-0719,Regular,Hyderabad,Standard
+CUST-0720,Occasional,Mumbai,Plus Member
+CUST-0721,Occasional,Delhi NCR,Standard
+CUST-0722,Regular,Hyderabad,Standard
+CUST-0723,Regular,Mumbai,Standard
+CUST-0724,Regular,Hyderabad,Standard
+CUST-0725,New,Pune,Plus Member
+CUST-0726,Regular,Mumbai,Plus Member
+CUST-0727,Regular,Pune,Plus Member
+CUST-0728,Regular,Hyderabad,Standard
+CUST-0729,Occasional,Pune,Standard
+CUST-0730,Regular,Bengaluru,Standard
+CUST-0731,Regular,Mumbai,Plus Member
+CUST-0732,Regular,Pune,Standard
+CUST-0733,New,Delhi NCR,Standard
+CUST-0734,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0735,Regular,Hyderabad,Standard
+CUST-0736,Occasional,Pune,Plus Member
+CUST-0737,Regular,Bengaluru,Standard
+CUST-0738,Regular,Hyderabad,Plus Member
+CUST-0739,Occasional,Delhi NCR,Standard
+CUST-0740,Regular,Hyderabad,Standard
+CUST-0741,Regular,Hyderabad,Standard
+CUST-0742,Regular,Pune,Standard
+CUST-0743,Regular,Mumbai,Plus Member
+CUST-0744,Regular,Hyderabad,Plus Member
+CUST-0745,VIP / Subscription,Pune,Plus Member
+CUST-0746,Occasional,Hyderabad,Standard
+CUST-0747,New,Delhi NCR,Plus Member
+CUST-0748,Occasional,Mumbai,Plus Member
+CUST-0749,Occasional,Bengaluru,Standard
+CUST-0750,Regular,Bengaluru,Plus Member
+CUST-0751,Regular,Delhi NCR,Plus Member
+CUST-0752,Regular,Bengaluru,Standard
+CUST-0753,Regular,Delhi NCR,Standard
+CUST-0754,Regular,Bengaluru,Plus Member
+CUST-0755,VIP / Subscription,Pune,Plus Member
+CUST-0756,New,Mumbai,Standard
+CUST-0757,Regular,Hyderabad,Standard
+CUST-0758,VIP / Subscription,Pune,Plus Member
+CUST-0759,Regular,Hyderabad,Standard
+CUST-0760,Regular,Pune,Plus Member
+CUST-0761,New,Hyderabad,Plus Member
+CUST-0762,Occasional,Bengaluru,Standard
+CUST-0763,VIP / Subscription,Mumbai,Plus Member
+CUST-0764,VIP / Subscription,Bengaluru,Plus Member
+CUST-0765,Regular,Delhi NCR,Plus Member
+CUST-0766,Regular,Delhi NCR,Standard
+CUST-0767,Regular,Pune,Standard
+CUST-0768,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0769,Regular,Mumbai,Standard
+CUST-0770,Regular,Mumbai,Plus Member
+CUST-0771,Regular,Mumbai,Standard
+CUST-0772,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0773,New,Hyderabad,Standard
+CUST-0774,VIP / Subscription,Bengaluru,Plus Member
+CUST-0775,Occasional,Bengaluru,Standard
+CUST-0776,Occasional,Delhi NCR,Standard
+CUST-0777,Regular,Mumbai,Standard
+CUST-0778,Regular,Mumbai,Standard
+CUST-0779,Regular,Mumbai,Standard
+CUST-0780,Occasional,Bengaluru,Standard
+CUST-0781,VIP / Subscription,Bengaluru,Plus Member
+CUST-0782,Regular,Mumbai,Standard
+CUST-0783,Regular,Bengaluru,Plus Member
+CUST-0784,New,Delhi NCR,Standard
+CUST-0785,Occasional,Pune,Plus Member
+CUST-0786,Regular,Pune,Standard
+CUST-0787,Regular,Delhi NCR,Standard
+CUST-0788,Regular,Bengaluru,Standard
+CUST-0789,Regular,Hyderabad,Plus Member
+CUST-0790,Regular,Mumbai,Standard
+CUST-0791,Occasional,Bengaluru,Standard
+CUST-0792,VIP / Subscription,Pune,Plus Member
+CUST-0793,Regular,Delhi NCR,Standard
+CUST-0794,Occasional,Delhi NCR,Plus Member
+CUST-0795,Regular,Delhi NCR,Standard
+CUST-0796,Regular,Delhi NCR,Standard
+CUST-0797,Regular,Delhi NCR,Standard
+CUST-0798,VIP / Subscription,Delhi NCR,Plus Member
+CUST-0799,Occasional,Pune,Standard
+CUST-0800,New,Hyderabad,Plus Member
